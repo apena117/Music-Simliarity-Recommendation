@@ -14,6 +14,8 @@ The project uses the Free Music Archive (FMA) dataset.
 - Standardized numerical features
 
 Original dataset: https://github.com/mdeff/fma
+Download: "fma_metadata.zip"
+Extract: "features.cvs" & "tracks.cvs"
 
 ## Methodology
 
