@@ -7,6 +7,8 @@ This project investigates whether unsupervised machine learning and dimensionali
 For in depth analysis of datatypes, variables, feature selection, visualization, models and their Hyperparameter tuning could be found here :
 https://docs.google.com/document/d/1FuQINHQ41WpYllWf_g-ZuDP3liioCslrCu42uHsDALI/edit?tab=t.0
 
+Download required files and access Jupyter Notebook to follow along.
+
 ## Dataset
 
 The project uses the Free Music Archive (FMA) dataset.
