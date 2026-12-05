@@ -4,7 +4,13 @@
 
 This project investigates whether unsupervised machine learning and dimensionality reduction can improve content-based music recommendation. The objective is to recommend acoustically similar songs regardless of genre and evaluate whether clustering improves recommendation quality and computational efficiency.
 
-In depth analysis and procedure of development could be found here: https://docs.google.com/document/d/1FuQINHQ41WpYllWf_g-ZuDP3liioCslrCu42uHsDALI/edit?tab=t.0
+In depth analysis of :
+dataset description
+pre-processing
+feature selection
+visualizations
+models 
+could be found here: https://docs.google.com/document/d/1FuQINHQ41WpYllWf_g-ZuDP3liioCslrCu42uHsDALI/edit?tab=t.0
 
 ## Dataset
 
